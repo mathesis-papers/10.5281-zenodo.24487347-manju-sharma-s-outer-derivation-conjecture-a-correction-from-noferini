@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "manju-sharma-outer-twisted-derivations",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/manju-sharma-outer-twisted-derivations",
-  "site_url": "https://papers.trureturing.org/manju-sharma-outer-twisted-derivations/",
   "doi": "10.5281/zenodo.24487348",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/manju-sharma-outer-twisted-derivations",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/manju-sharma-outer-twisted-derivations/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "manju-sharma-outer-twisted-derivations"
 }
